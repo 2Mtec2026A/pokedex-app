@@ -3,3 +3,7 @@ git config --global user.email gallojunior@gmail.com
 
 -- Criar um projeto React Native
 npx create-expo-app@latest pokedex
+
+
+cd pokedex
+npm i @expo/vector-icons
